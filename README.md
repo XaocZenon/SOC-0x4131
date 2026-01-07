@@ -6,20 +6,13 @@ You can watch this bootcamp in Youtube TryHackBox
 Session 1 : https://youtu.be/-lwI1ifaIXQ
 
 # Files
+-Modules & tasks & Vocab
+--M0
+--M1
+--M2
 
+-Assest files
 
-
-Modules & tasks & Vocab
-| -M0
-| -M1
-| -M2
-|
-Assest files
-|
-|
-|
-|
-|
 
 
 # Special Thanks
